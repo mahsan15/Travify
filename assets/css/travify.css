@@ -2326,7 +2326,7 @@ img {
 
 .section.cta {
   background-color: #0000;
-  background-image: linear-gradient(#000000a6, #000000a6), url("https://cdn.prod.website-files.com/6a13e532999601af0ed6354d/6a2122d55f2930f34b4cbda7_Lone%20Trekker%20in%20the%20Majestic%20Mountains.webp");
+  background-image: linear-gradient(#000000a6, #000000a6), url("../images/service-lone-trekker-mountains.webp");
   background-position: 0 0, 50%;
   background-size: auto, cover;
 }
@@ -4279,7 +4279,7 @@ img {
 
 .style-guide-hero-area {
   padding-top: var(--_spacing---space-1-large);
-  background-image: linear-gradient(#000c, #000c), url("https://cdn.prod.website-files.com/6a13e532999601af0ed6354d/6a1a7be25fed8844a9f20c2e_676a5be2241d172da5e474b9a482a63d_Vector%201%20(1).webp"), url("https://cdn.prod.website-files.com/6a13e532999601af0ed6354d/6a16bdac61659e805dce87ca_image%20139.webp");
+  background-image: linear-gradient(#000c, #000c), url("../images/hero-color-shape.webp"), url("../images/experience-tropical-pier.webp");
   background-position: 0 0, 50% 0, 50%;
   background-repeat: repeat, no-repeat, no-repeat;
   background-size: auto, 100%, cover;
@@ -5795,7 +5795,7 @@ img {
   }
 
   .home-hero-area {
-    background-image: linear-gradient(#6666 9.21%, #0006 90.57%), url("https://cdn.prod.website-files.com/6a13e532999601af0ed6354d/6a1a7be25fed8844a9f20c2e_676a5be2241d172da5e474b9a482a63d_Vector%201%20(1).webp"), url("https://cdn.prod.website-files.com/6a13e532999601af0ed6354d/6a156ae56d679b0c3e1c5fa7_3cc121560098ced27cd5a9ac30064d72_image%2014%20(2).webp");
+    background-image: linear-gradient(#6666 9.21%, #0006 90.57%), url("../images/hero-color-shape.webp"), url("https://cdn.prod.website-files.com/6a13e532999601af0ed6354d/6a156ae56d679b0c3e1c5fa7_3cc121560098ced27cd5a9ac30064d72_image%2014%20(2).webp");
     background-position: 0 0, 50% 0, 50%;
     background-repeat: repeat, no-repeat, repeat;
     background-size: auto, 100% 36.1873rem, cover;
